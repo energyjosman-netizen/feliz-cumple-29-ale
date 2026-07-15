@@ -1,0 +1,41 @@
+/*=========================================================
+AURA DESIGN SYSTEM v1.0
+=========================================================*/
+
+:root{
+
+/* Colores */
+
+--canvas:#FAF8F5;
+--paper:#FFFFFF;
+--surface:#F2EEE8;
+
+--text:#2F2A26;
+--muted:#7E766E;
+
+--gold:#C9A96E;
+
+/* Espaciado */
+
+--space-xs:12px;
+--space-sm:20px;
+--space-md:40px;
+--space-lg:80px;
+--space-xl:140px;
+
+/* Bordes */
+
+--radius-sm:12px;
+--radius-md:18px;
+--radius-lg:26px;
+
+/* Sombras */
+
+--shadow-soft:0 20px 50px rgba(47,42,38,.05);
+--shadow-medium:0 35px 80px rgba(47,42,38,.08);
+
+/* Animaciones */
+
+--ease:cubic-bezier(.22,1,.36,1);
+
+}

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Alejandra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="aura-app">
+
+    <section class="scene scene-opening" data-aos="fade-up">
+      <div class="opening-inner">
+        <p class="opening-kicker">Para ti</p>
+        <h1>Alejandra</h1>
+        <p class="opening-subtitle">Una pequeña experiencia para mirar con calma lo bonito que has construido.</p>
+
+        <div class="opening-actions">
+          <button id="startExperience" class="music-btn">Comenzar la experiencia</button>
+          <div class="scroll-hint">Desliza</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene scene-portrait">
+      <div class="portrait-frame" data-aos="fade-right">
+        <img src="assets/img/final/03.jpg" alt="Alejandra">
+      </div>
+
+      <div class="portrait-copy" data-aos="fade-left">
+        <p class="section-label">TU ESENCIA</p>
+        <h2>Hay personas que no necesitan llamar la atención.<br>La luz simplemente decide acompañarlas.</h2>
+        <p>Y quienes tenemos la fortuna de conocerlas, aprendemos a reconocer esa luz.</p>
+      </div>
+    </section>
+
+    <section class="scene scene-world">
+      <div class="world-header" data-aos="fade-up">
+        <p class="section-label">TU MUNDO</p>
+        <h2>Lo más bonito también vive en los días pequeños.</h2>
+        <p>En sus risas, en sus pasos, en la forma en que te buscan.</p>
+      </div>
+
+      <div class="world-content">
+
+        <div class="world-video-intro" data-aos="fade-up">
+          <p class="section-label">EL COMIENZO</p>
+          <h3>Hay historias que vuelven a empezar<br>cada vez que las miramos.</h3>
+          <p>El tiempo pasa.<br>Lo importante permanece.</p>
+        </div>
+
+        <div class="video-card large" data-aos="zoom-in">
+          <button id="playMemory" class="music-btn">▶ Ver este recuerdo</button>
+
+          <div id="memoryVideo" class="memory-video-hidden">
+            <video id="memoryMovie" muted playsinline preload="auto">
+              <source src="assets/video/final/ninos.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <div class="world-quote" data-aos="fade-up">
+          <p>Ellos también son parte de tu luz.</p>
+        </div>
+
+        <div class="photo-pair second">
+          <img data-aos="fade-up" src="assets/img/final/12.jpg" alt="Gabriel y Mariana">
+          <img data-aos="fade-up" data-aos-delay="150" src="assets/img/final/13.jpg" alt="Gabriel y Mariana">
+        </div>
+
+      </div>
+    </section>
+
+    <section class="scene scene-paths">
+      <div class="paths-intro" data-aos="fade-up">
+        <p class="section-label">LOS CAMINOS</p>
+        <h2>Hay lugares que se vuelven distintos cuando alguien especial estuvo ahí.</h2>
+      </div>
+
+      <div class="paths-strip">
+        <article class="path-card" data-aos="fade-up">
+          <img src="assets/img/final/01.jpg" alt="Chicago">
+          <div class="path-card-copy">
+            <span>Un lugar</span>
+            <p>Los lugares también guardan algo de quienes los vivieron.</p>
+          </div>
+        </article>
+
+        <article class="path-card" data-aos="fade-up" data-aos-delay="100">
+          <img src="assets/img/final/02.jpg" alt="Viaje">
+          <div class="path-card-copy">
+            <span>Un instante</span>
+            <p>Los recuerdos comienzan mucho antes de volver a mirarlos.</p>
+          </div>
+        </article>
+
+        <article class="path-card" data-aos="fade-up" data-aos-delay="200">
+          <img src="assets/img/final/05.jpg" alt="Playa">
+          <div class="path-card-copy">
+            <span>Una pausa</span>
+            <p>Hay momentos que se quedan aunque el tiempo avance.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="scene scene-memory">
+      <div class="memory-header" data-aos="fade-up">
+        <p class="section-label">RECUERDOS</p>
+        <h2>Hay instantes que siguen viviendo aunque el tiempo avance.</h2>
+        <p>No necesitan explicación.<br>Solo volver a mirarlos.</p>
+      </div>
+
+      <div class="memory-masonry">
+        <figure class="memory-card memory-card-1" data-aos="fade-up"><img src="assets/img/final/07.jpg" alt="Recuerdo"></figure>
+        <figure class="memory-card memory-card-2" data-aos="fade-up" data-aos-delay="100"><img src="assets/img/final/09.jpg" alt="Recuerdo"></figure>
+        <figure class="memory-card memory-card-3" data-aos="fade-up" data-aos-delay="200"><img src="assets/img/final/18.jpg" alt="Recuerdo"></figure>
+        <figure class="memory-card memory-card-4" data-aos="fade-up" data-aos-delay="300"><img src="assets/img/final/21.jpg" alt="Recuerdo"></figure>
+      </div>
+    </section>
+
+    <section class="scene scene-letter">
+      <div class="letter-wrapper" data-aos="fade-up">
+        <p class="section-label">UNA CARTA</p>
+        <h2>Hay cosas que merecen decirse sin prisa.</h2>
+
+        <div class="letter-paper premium-letter">
+          <p>Ale,</p>
+          <p>Esta pausa es para reconocerte. No sólo por lo que haces, sino por la forma en que sostienes y sigues adelante.</p>
+          <p>Hay una fuerza tuya que muchas veces pasa en silencio, pero que deja huella en quienes te tenemos cerca.</p>
+          <p>Hoy recibe esto sólo como un detalle bonito para recordarte lo valiosa que eres.</p>
+
+          <p class="letter-signature">
+            Con cariño,<br>
+            José Manuel
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene scene-ticket">
+  <div class="ticket-intro" data-aos="fade-up">
+    <p class="section-label">EL REGALO</p>
+    <h2>Tengo una sorpresa más.</h2>
+    <p>Para abrirla, escribe la fecha que cambió nuestra vida.</p>
+  </div>
+
+  <div class="password-card" data-aos="fade-up">
+    <p class="password-hint">Formato: DDMMAAAA</p>
+
+    <input
+      id="ticketPassword"
+      type="password"
+      inputmode="numeric"
+      placeholder="Escribe la fecha"
+      maxlength="8"
+    >
+
+    <button id="unlockTicket" class="music-btn">
+      Abrir sorpresa
+    </button>
+
+    <p id="passwordMessage" class="password-message"></p>
+  </div>
+
+  <div id="ticketReveal" class="ticket-card ticket-hidden">
+    <p class="ticket-label">A VIVIR</p>
+    <h3>Odin Dupeyrón</h3>
+    <p>Viernes 24 de julio · 8:00 pm</p>
+    <p>Auditorio Flor de Tabasco</p>
+
+    <a href="assets/documents/Boletos.pdf" target="_blank">Ver boletos</a>
+  </div>
+</section>
+<section class="scene scene-race">
+  <div class="race-intro" data-aos="fade-up">
+    <p class="section-label">OTRA SORPRESA</p>
+    <h2>También tienes una nueva meta.</h2>
+    <p>11 de octubre · 10 kilómetros</p>
+  </div>
+
+  <div class="race-card" data-aos="fade-up">
+    <img
+      src="assets/img/carrera.jpg"
+      alt="Inscripción a carrera de 10 kilómetros"
+    >
+
+    <button id="aleSongButton" class="music-btn" type="button">
+      ♫ Escuchar tu canción
+    </button>
+
+    <audio id="aleSong" preload="metadata">
+      <source src="assets/audio/cancion-ale.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</section>
+    <section class="scene scene-dinner">
+      <div class="dinner-intro" data-aos="fade-up">
+        <p class="section-label">UNA ÚLTIMA SORPRESA</p>
+        <h2>Ale... ahora te toca a ti.</h2>
+        <p>Pero todavía queda una decisión que quiero que sea completamente tuya.</p>
+      </div>
+
+      <div class="choice-card" data-aos="fade-up">
+        <h3>Si pudieras elegir este momento... ¿cuál sería?</h3>
+        <p class="choice-subtitle">Yo me encargo del resto.</p>
+
+        <div class="choice-buttons">
+          <button class="mode-btn" data-mode="pareja">Solo tú y yo ❤️</button>
+          <button class="mode-btn" data-mode="familia">Con Gabriel y Mariana 👨‍👩‍👧‍👦</button>
+          <button class="mode-btn" data-mode="personalizado">
+✨ Tú decides
+</button>
+        </div>
+
+        <div id="restaurant-options"></div>
+      </div>
+    </section>
+
+    <section class="scene scene-final">
+
+    <div class="final-inner">
+
+    <h2>
+
+    Feliz cumpleaños, Ale.
+
+    </h2>
+
+    <span>
+
+    José Manuel
+
+    </span>
+
+    </div>
+
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1400,
+      easing: "ease-out-cubic",
+      once: true,
+      offset: 120
+    });
+  </script>
+  <div class="gold-particles"></div>
+</body>
+</html>
